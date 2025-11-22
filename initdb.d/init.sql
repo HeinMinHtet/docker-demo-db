@@ -1,0 +1,9 @@
+
+
+CREATE DATABASE IF NOT EXISTS `myflask-app-db`;
+USE `myflask-app-db`;
+
+CREATE TABLE IF NOT EXISTS logs (
+  id BIGINT PRIMARY KEY AUTO_INCREMENT,
+  created_at DATETIME NOT NULL
+);
